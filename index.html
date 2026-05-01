@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Marca</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { margin:0; font-family: Arial; background:#f5f5f5; }
+    header { background:black; color:white; text-align:center; padding:30px; }
+    header h1 { margin:0; }
+    .container { padding:20px; }
+    h2 { margin-top:30px; }
+    .products { display:grid; grid-template-columns:1fr; gap:20px; }
+    .product { background:white; padding:15px; border-radius:12px; }
+    img { width:100%; border-radius:10px; }
+    .price { font-weight:bold; }
+    .gallery { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    footer { text-align:center; padding:20px; color:gray; }
+    .btn { display:block; background:black; color:white; padding:10px; text-align:center; border-radius:8px; margin-top:10px; text-decoration:none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mi Marca</h1>
+  <p>Estilo, actitud y personalidad</p>
+</header>
+
+<div class="container">
+
+  <h2>Historia</h2>
+  <p>Mi Marca nace con la idea de representar a personas auténticas, con estilo propio y ganas de destacar. No es solo ropa, es una forma de expresarte.</p>
+
+  <h2>Productos</h2>
+  <div class="products">
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+      <h3>Camiseta Urban</h3>
+      <p>Tallas: S - M - L</p>
+      <p class="price">$25</p>
+      <a class="btn" href="https://wa.me/593997489217">Comprar por WhatsApp</a>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1544441893-675973e31985">
+      <h3>Hoodie Classic</h3>
+      <p>Tallas: S - M - L</p>
+      <p class="price">$45</p>
+      <a class="btn" href="https://wa.me/593997489217">Comprar por WhatsApp</a>
+    </div>
+
+  </div>
+
+  <h2>Galería</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1520975922203-bb8a5c8d8c2d">
+    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+    <img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a2a">
+    <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd53">
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Mi Marca
+</footer>
+
+</body>
+</html>
